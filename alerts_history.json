@@ -1,5 +1,37 @@
 [
   {
+    "symbol": "SILVERBEES.NS",
+    "name": "Nippon India Silver ETF",
+    "curr": 143.98,
+    "target": 189.92,
+    "low52": 137.6,
+    "sma200": 218.31,
+    "statusType": "target",
+    "badgeLabel": "\ud83d\udea8 TARGET BUY HIT",
+    "reasons": [
+      "\ud83c\udfaf Target Hit: Rs.143.98 <= Target Rs.189.92",
+      "\ud83d\udcca Below 200-DMA: Rs.143.98 < Rs.218.31",
+      "\ud83d\udcca Below 50-DMA: Rs.143.98 < Rs.186.17"
+    ],
+    "time": "02-Dec-2026 12:50 PM IST"
+  },
+  {
+    "symbol": "GOLDBEES.NS",
+    "name": "Nippon India ETF Gold BeES",
+    "curr": 101.99,
+    "target": 117.35,
+    "low52": 99.88,
+    "sma200": 122.32,
+    "statusType": "target",
+    "badgeLabel": "\ud83d\udea8 TARGET BUY HIT",
+    "reasons": [
+      "\ud83c\udfaf Target Hit: Rs.101.99 <= Target Rs.117.35",
+      "\ud83d\udcca Below 200-DMA: Rs.101.99 < Rs.122.32",
+      "\ud83d\udcca Below 50-DMA: Rs.101.99 < Rs.116.04"
+    ],
+    "time": "02-Dec-2026 12:50 PM IST"
+  },
+  {
     "symbol": "ITC.NS",
     "name": "ITC LTD",
     "curr": 256.55,
