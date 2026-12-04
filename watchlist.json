@@ -5,11 +5,11 @@
     "alert_below_52w_low": true,
     "alert_below_200dma": true,
     "alert_below_50dma": true,
-    "current_price": 101.99,
+    "current_price": 103.17,
     "low_52w": 99.88,
-    "sma_200": 122.32,
-    "sma_50": 116.04,
-    "last_scanned": "02-Dec-2026 12:50 PM IST"
+    "sma_200": 122.09,
+    "sma_50": 115.14,
+    "last_scanned": "04-Dec-2026 10:20 AM IST"
   },
   "SILVERBEES.NS": {
     "name": "Nippon India Silver ETF",
@@ -17,11 +17,11 @@
     "alert_below_52w_low": true,
     "alert_below_200dma": true,
     "alert_below_50dma": true,
-    "current_price": 143.98,
+    "current_price": 145.47,
     "low_52w": 137.6,
-    "sma_200": 218.31,
-    "sma_50": 186.17,
-    "last_scanned": "02-Dec-2026 12:50 PM IST"
+    "sma_200": 217.43,
+    "sma_50": 183.19,
+    "last_scanned": "04-Dec-2026 10:20 AM IST"
   },
   "ITC.NS": {
     "name": "ITC LTD",
@@ -29,10 +29,10 @@
     "alert_below_52w_low": true,
     "alert_below_200dma": true,
     "alert_below_50dma": true,
-    "current_price": 302.9,
+    "current_price": 299.7,
     "low_52w": 252.8,
-    "sma_200": 285.46,
-    "sma_50": 275.51,
-    "last_scanned": "02-Dec-2026 12:50 PM IST"
+    "sma_200": 285.32,
+    "sma_50": 276.91,
+    "last_scanned": "04-Dec-2026 10:20 AM IST"
   }
 }
